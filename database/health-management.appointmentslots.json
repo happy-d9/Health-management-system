@@ -1,0 +1,2520 @@
+[{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd0c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd0d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd0e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd0f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd10"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd11"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd12"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd13"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd15"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd16"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd17"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd18"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd19"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd1a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-22T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd1c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd1d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd1e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd1f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd20"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd21"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd22"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd23"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd25"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd26"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd27"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd28"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd29"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd2a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-29T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd2c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd2d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd2e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd2f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd30"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd31"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd32"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd33"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd35"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd36"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd37"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd38"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd39"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd3a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-05T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd3c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd3d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd3e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd3f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd40"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd41"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd42"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd43"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd45"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd46"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd47"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd48"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd49"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd4a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-12T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd4c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd4d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd4e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd4f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd50"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd51"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd52"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd53"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd55"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd56"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd57"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd58"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd59"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd5a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd5c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd5d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd5e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd5f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd60"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd61"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd62"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd63"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd65"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd66"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd67"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd68"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd69"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd6a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-31T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd6c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd6d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd6e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd6f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd70"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd71"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd72"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd73"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd75"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd76"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd77"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd78"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd79"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd7a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-07T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd7c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd7d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd7e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd7f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd80"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd81"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd82"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd83"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd85"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd86"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd87"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd88"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd89"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd8a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-14T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd8c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd8d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd8e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd8f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd90"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd91"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd92"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd93"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd95"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd96"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd97"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd98"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd99"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd9a"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd9c"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd9d"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd9e"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cd9f"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda0"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda1"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda2"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda3"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda5"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda6"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda7"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda8"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cda9"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdaa"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-02T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdac"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdad"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdae"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdaf"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb0"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb1"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb2"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb3"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb5"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb6"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb7"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb8"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdb9"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdba"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-09T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdbc"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "09:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdbd"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "09:30",
+  "endTime": "10:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdbe"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "10:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdbf"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "10:30",
+  "endTime": "11:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc0"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "11:00",
+  "endTime": "11:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc1"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "11:30",
+  "endTime": "12:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc2"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "12:00",
+  "endTime": "12:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc3"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "12:30",
+  "endTime": "13:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc5"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "17:00",
+  "endTime": "17:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc6"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "17:30",
+  "endTime": "18:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc7"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "18:00",
+  "endTime": "18:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc8"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "18:30",
+  "endTime": "19:00",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdc9"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "19:00",
+  "endTime": "19:30",
+  "isBooked": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c1374b998e57390130cdca"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "date": {
+    "$date": "2026-04-16T18:30:00.000Z"
+  },
+  "startTime": "19:30",
+  "endTime": "20:00",
+  "isBooked": false,
+  "__v": 0
+}]

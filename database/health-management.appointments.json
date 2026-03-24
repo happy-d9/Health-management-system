@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "69c13789998e57390130ce16"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "patient": {
+    "$oid": "69c1366d998e57390130ccd1"
+  },
+  "slot": {
+    "$oid": "69c1374a998e57390130cd53"
+  },
+  "date": {
+    "$date": "2026-03-24T18:30:00.000Z"
+  },
+  "time": "12:30",
+  "patientDetails": {
+    "fullName": "happy patel",
+    "email": "happy@gmail.com",
+    "phone": "7845120369",
+    "age": 20,
+    "gender": "Female",
+    "address": "Ahmedabad"
+  },
+  "status": "booked",
+  "reason": "",
+  "medicines": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c13810998e57390130cf97"
+  },
+  "doctor": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "patient": {
+    "$oid": "69c1366d998e57390130ccd1"
+  },
+  "slot": {
+    "$oid": "69c1374b998e57390130cd93"
+  },
+  "date": {
+    "$date": "2026-03-26T18:30:00.000Z"
+  },
+  "time": "12:30",
+  "patientDetails": {
+    "fullName": "happy patel",
+    "email": "happy@gmail.com",
+    "phone": "9874596354",
+    "age": 20,
+    "gender": "Female",
+    "address": "Ahmedabad"
+  },
+  "status": "booked",
+  "reason": "",
+  "medicines": [],
+  "__v": 0
+}]

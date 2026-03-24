@@ -1,0 +1,83 @@
+[{
+  "_id": {
+    "$oid": "69c1374a998e57390130cd01"
+  },
+  "doctor": {
+    "$oid": "69c13618998e57390130ccce"
+  },
+  "specialization": "orthopedic",
+  "experience": 10,
+  "fee": 150,
+  "hospital": "orthopedic center",
+  "rating": 4.5,
+  "doctor_img": "1774270282944.png",
+  "availability": [
+    {
+      "day": "Mon",
+      "slots": [
+        {
+          "startTime": "09:00",
+          "endTime": "13:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd03"
+          }
+        },
+        {
+          "startTime": "17:00",
+          "endTime": "20:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd04"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "69c1374a998e57390130cd02"
+      }
+    },
+    {
+      "day": "Wed",
+      "slots": [
+        {
+          "startTime": "09:00",
+          "endTime": "13:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd06"
+          }
+        },
+        {
+          "startTime": "17:00",
+          "endTime": "20:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd07"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "69c1374a998e57390130cd05"
+      }
+    },
+    {
+      "day": "Fri",
+      "slots": [
+        {
+          "startTime": "09:00",
+          "endTime": "13:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd09"
+          }
+        },
+        {
+          "startTime": "17:00",
+          "endTime": "20:00",
+          "_id": {
+            "$oid": "69c1374a998e57390130cd0a"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "69c1374a998e57390130cd08"
+      }
+    }
+  ],
+  "__v": 0
+}]
