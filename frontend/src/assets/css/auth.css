@@ -1,0 +1,189 @@
+.site-register-main-wrap {
+    padding: 100px 0;
+    background: linear-gradient(135deg, hsl(174, 62%, 95%) 0%, hsl(200, 40%, 98%) 50%, hsl(12, 80%, 97%) 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-register-main-wrap .site-register-main-content {
+    text-align: center;
+}
+
+.site-register-main-wrap .site-register-main-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 45px;
+    color: var(--black);
+    padding-bottom: 15px;
+}
+
+.site-register-main-wrap .site-register-main-content p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--textcolor);
+    padding-bottom: 40px;
+}
+
+.site-register-main-wrap .auth-page {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px #00000091;
+}
+
+.site-form .site-form-input {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px
+}
+
+.site-form .site-form-input .site-label {
+    padding-bottom: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--black);
+}
+
+.site-form .site-form-input input,
+.site-form .site-form-input select {
+    padding: 8px 15px;
+    font-size: 16px;
+    line-height: 20px;
+    border-radius: 10px;
+    border-color: #00000091;
+    border-width: 1px;
+}
+
+.site-form .site-form-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.site-form .site-form-btn .common-btn {
+    width: 50%;
+    border: none;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login p {
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--black);
+    font-weight: 500;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login p a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login .site-nav-btn {
+    margin-top: 20px;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login .site-nav-btn a {
+    color: var(--textcolor);
+    font-size: 16px;
+    line-height: 20px;
+    display: inline-flex;
+    align-items: center;
+    transition: all .3s ease;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login .site-nav-btn a .site-form-icon {
+    margin-right: 10px;
+}
+
+.site-register-main-wrap .auth-page .site-register-link-login .site-nav-btn a:hover {
+    color: var(--primary);
+}
+
+.site-form .site-form-input input:focus,
+.site-form .site-form-input select:focus {
+    border: 2px solid var(--primary);
+}
+
+.site-form .error {
+    text-align: center;
+    margin-top: 15px;
+    color: #c90000;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+@media screen and (max-width:1024px) {
+    .site-register-main-wrap {
+        padding: 95px 0;
+    }
+
+    .site-register-main-wrap .auth-page {
+        padding: 20px;
+    }
+
+    .site-register-main-wrap .site-register-main-content h2 {
+        font-size: 30px;
+        line-height: 35px;
+        padding-bottom: 10px;
+    }
+
+    .site-register-main-wrap .site-register-main-content p {
+        font-size: 16px;
+        line-height: 1.13;
+        padding-bottom: 10px;
+    }
+
+    .site-register-main-wrap .site-register-main-content h2 {
+        font-size: 35px;
+        line-height: 40px;
+        padding-bottom: 15px;
+    }
+
+    .site-register-main-wrap .site-register-main-content p {
+        font-size: 16px;
+        line-height: 1.06;
+        padding-bottom: 20px;
+    }
+
+    .site-form .site-form-input {
+        padding-bottom: 15px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .site-register-main-wrap {
+        padding: 80px 0;
+    }
+
+    .site-register-main-wrap .auth-page {
+        padding: 20px;
+    }
+
+    .site-register-main-wrap .site-register-main-content h2 {
+        font-size: 35px;
+        line-height: 45px;
+        padding-bottom: 15px;
+    }
+
+    .site-register-main-wrap .site-register-main-content p {
+        font-size: 16px;
+        line-height: 1.13;
+        padding-bottom: 20px;
+    }
+}
